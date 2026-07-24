@@ -66,6 +66,22 @@ verleiht keine Eigentums- oder Systemrechte und ist keine Voraussetzung für die
 kostenlose Community. Alle offiziellen Wege und Regeln stehen im
 [JARVIS Supportportal](https://jarvisserver.org/support/).
 
+### Latest Verified Milestone · 25 July 2026
+
+The support and community infrastructure has moved from planning into
+production: the public support portal is live, both Ko-fi membership tiers can
+be joined, their Discord roles are connected, and all 26 custom server roles
+have been placed into a documented hierarchy without changing channel or role
+permissions.
+
+This is a real operating milestone, but not a fabricated payment test. The
+first genuine supporter transaction and complete entitlement lifecycle remain
+open until they happen under controlled observation.
+
+**Public evidence:** [Build Log](BUILD_LOG.md) ·
+[Support Portal](https://jarvisserver.org/support/) ·
+[Launch Report](https://jarvisserver.org/updates/support-uplink-live/)
+
 <p align="center"><strong>BUILD HONESTLY · TEST DEEPLY · DOCUMENT EVERYTHING</strong></p>
 
 ---
