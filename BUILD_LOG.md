@@ -4,6 +4,48 @@ This log records selected public milestones. It intentionally excludes
 credentials, private repositories, personal payment data, raw security events
 and unreleased operating-system source code.
 
+## 3 August 2026 — Platform and Solutions Revenue Path Live
+
+JARVIS SYSTEM now exposes a clear, truthful path from the engineering project
+to real project enquiries without presenting unfinished infrastructure as a
+finished commercial product.
+
+### Shipped
+
+- Public, cross-industry [JARVIS Solutions](https://jarvisserver.org/solutions/)
+  page for websites, landingpages, redesigns and ongoing care.
+- A fixed-scope passive Website Clarity & Technical Check for Swiss B2B
+  websites, published through the official Ko-fi service path.
+- Small Linux, server, automation and dashboard enquiries are accepted only
+  after competence, security and scope review.
+- Managed hosting remains gated by tenant isolation, TLS, monitoring,
+  backup/restore, incident handling and a documented exit path.
+- LinkedIn, Reddit, GitHub, freelance profiles and the official Network page
+  point back to the same project and service origin.
+- The private human-gated opportunity system runs on the separated AI Core;
+  it ranks and records opportunities but cannot submit applications, sign
+  contracts or move money autonomously.
+
+### Integrity Boundary
+
+- JARVIS OS remains the core project and is not replaced by the service path.
+- No public ISO, finished custom kernel, guaranteed ranking, guaranteed
+  availability, fabricated customer, fabricated payment or fabricated
+  telemetry is claimed.
+- Publicly visible hosting is not marketed as unrestricted VPS or root-server
+  rental.
+- Customer contact, application submission, contracts and payments remain
+  human-controlled actions.
+
+### Public References
+
+- [JARVIS Solutions](https://jarvisserver.org/solutions/)
+- [Platform and Solutions update](https://jarvisserver.org/updates/jarvis-platform-solutions-ai-core-august-2026/)
+- [Official Network](https://jarvisserver.org/connect/)
+- [Website Check](https://ko-fi.com/jarvissystem/commissions)
+
+---
+
 ## 25 July 2026 — Support and Community Infrastructure Live
 
 JARVIS SYSTEM now has an operational, cross-linked support path rather than a
@@ -48,7 +90,7 @@ design-only mock-up.
 - [JARVIS Network](https://jarvisserver.org/connect/)
 - [Discord community](https://discord.gg/DWBwuUhXmv)
 - [X / @JarvisSystemCH](https://x.com/JarvisSystemCH)
-- [Oliver-Frank Pristaff on LinkedIn](https://www.linkedin.com/in/oliver-frank-pristaff/)
+- [Oliver-frank Pristaff on LinkedIn](https://www.linkedin.com/in/oliver-frank-pristaff/)
 
 ---
 
