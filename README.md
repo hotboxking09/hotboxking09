@@ -7,6 +7,8 @@
 <h1 align="center">JARVIS SYSTEM</h1>
 <p align="center"><strong>Independent Technology Project · Operating System · Digital Solutions · Switzerland</strong></p>
 <p align="center">
+  <a href="https://jarvisserver.org/uebersicht/"><strong>OVERVIEW</strong></a>
+  &nbsp;·&nbsp;
   <a href="https://jarvisserver.org/connect/"><strong>OFFICIAL NETWORK</strong></a>
   &nbsp;·&nbsp;
   <a href="https://jarvisserver.org/solutions/"><strong>SOLUTIONS</strong></a>
@@ -40,6 +42,7 @@ Ich bin **Oliver-frank Pristaff**, Gründer und Entwickler von **JARVIS SYSTEM**
 - **Redesign & Verbesserung** — bestehende Seiten verständlicher, mobiler und technisch sauberer aufbauen
 - **Website Check** — passiver 16-Punkte Klarheits- & Technik-Check für Schweizer B2B-Websites mit PDF-Bericht
 - **Care & Content** — kontrollierte Text-, Bild-, Stellen-, Ferien- und Technikänderungen
+- **Local IT & Vor Ort** — regionale Einrichtung, Fehleranalyse, Geräte-/Datenhilfe und praktische Standortlösungen nach klarer Aufnahme
 - **Linux, Server & Automation** — kleine, klar abgegrenzte Aufgaben nach Kompetenz-, Sicherheits- und Scopeprüfung
 - **Managed Hosting** — nur nach technischer Aufnahme, Backup-/Restore-Prüfung und schriftlicher Leistungsdefinition
 
@@ -48,6 +51,7 @@ Ich bin **Oliver-frank Pristaff**, Gründer und Entwickler von **JARVIS SYSTEM**
 
 ### Project Uplink
 
+- **Vollständiger Website-Index:** [JARVIS Übersicht](https://jarvisserver.org/uebersicht/)
 - **Zentrales Linkverzeichnis:** [JARVIS Network](https://jarvisserver.org/connect/)
 - **Web- und Systemleistungen:** [JARVIS Solutions](https://jarvisserver.org/solutions/)
 - **Website Klarheits- & Technik-Check:** [Ko-fi Services](https://ko-fi.com/jarvissystem/commissions)
@@ -82,11 +86,11 @@ verleiht keine Eigentums- oder Systemrechte und ist keine Voraussetzung für die
 kostenlose Community. Alle offiziellen Wege und Regeln stehen im
 [JARVIS Supportportal](https://jarvisserver.org/support/).
 
-### Latest Verified Milestone · 3 August 2026
+### Latest Verified Milestone · 4 August 2026
 
 JARVIS SYSTEM now presents both sides of the project clearly: JARVIS OS remains
 the long-term core, while JARVIS Solutions is open for real, cross-industry
-website, redesign, care and selected system enquiries. The public Solutions
+website, redesign, website-check, care, regional Local IT and selected system enquiries. The public Solutions
 page, LinkedIn service positioning, Reddit project presence, freelance
 profiles and the first fixed-scope Website Check are connected to one verified
 project path.
