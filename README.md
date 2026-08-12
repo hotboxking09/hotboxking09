@@ -13,6 +13,8 @@
   &nbsp;·&nbsp;
   <a href="https://jarvisserver.org/solutions/"><strong>SOLUTIONS</strong></a>
   &nbsp;·&nbsp;
+  <a href="https://jarvisserver.org/shop/"><strong>SHOP</strong></a>
+  &nbsp;·&nbsp;
   <a href="https://x.com/JarvisSystemCH"><strong>X / @JarvisSystemCH</strong></a>
   &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/oliver-frank-pristaff/"><strong>LINKEDIN</strong></a>
@@ -54,6 +56,7 @@ Ich bin **Oliver-frank Pristaff**, Gründer und Entwickler von **JARVIS SYSTEM**
 - **Vollständiger Website-Index:** [JARVIS Übersicht](https://jarvisserver.org/uebersicht/)
 - **Zentrales Linkverzeichnis:** [JARVIS Network](https://jarvisserver.org/connect/)
 - **Web- und Systemleistungen:** [JARVIS Solutions](https://jarvisserver.org/solutions/)
+- **CORE SERIES 01:** [Offizieller JARVIS Shop](https://jarvisserver.org/shop/)
 - **Website Klarheits- & Technik-Check:** [Ko-fi Services](https://ko-fi.com/jarvissystem/commissions)
 - **Offizielles Supportportal:** [Modell, Regeln und transparente Wege](https://jarvisserver.org/support/)
 - **Einmalige Unterstützung:** [Ko-fi / JARVIS SYSTEM](https://ko-fi.com/jarvissystem)
@@ -86,29 +89,28 @@ verleiht keine Eigentums- oder Systemrechte und ist keine Voraussetzung für die
 kostenlose Community. Alle offiziellen Wege und Regeln stehen im
 [JARVIS Supportportal](https://jarvisserver.org/support/).
 
-### Latest Verified Milestone · 4 August 2026
+### Latest Verified Milestone · 12 August 2026
 
-JARVIS SYSTEM now presents both sides of the project clearly: JARVIS OS remains
-the long-term core, while JARVIS Solutions is open for real, cross-industry
-website, redesign, website-check, care, regional Local IT and selected system enquiries. The public Solutions
-page, LinkedIn service positioning, Reddit project presence, freelance
-profiles and the first fixed-scope Website Check are connected to one verified
-project path.
+The first official JARVIS shop and product drop are live. CORE SERIES 01
+contains 12 made-to-order pieces across six colourways: six heavyweight
+T-shirts and six premium hoodies. The bilingual JARVIS cart uses live CHF
+variant data and hands the final payment step to the branded checkout on
+`checkout.jarvisserver.org`.
 
-The underlying platform has also grown into two separated Linux core systems,
-AEGIS SOC with signed update and rollback paths, a local AI runtime with
-encrypted project context, and a private human-gated opportunity desk. These
-are documented engineering assets, not claims of a finished public product or
-guaranteed income.
+Since the previous milestone, AEGIS Threat Observatory V2, JARVIS Community
+Control, the privacy-bounded NEXUS assistant and a clearer services, products
+and engineering structure have also gone live. The digital shop, checkout,
+support and payout paths are verified; physical print, fit and wash sample
+acceptance remains the next product QA step and is not claimed as complete.
 
 **Public evidence:** [Build Log](BUILD_LOG.md) ·
-[JARVIS Solutions](https://jarvisserver.org/solutions/) ·
-[Platform Update](https://jarvisserver.org/updates/jarvis-platform-solutions-ai-core-august-2026/)
+[JARVIS Shop](https://jarvisserver.org/shop/) ·
+[Launch Report](https://jarvisserver.org/updates/core-series-01-shop-live/)
 
 <p align="center"><strong>BUILD HONESTLY · TEST DEEPLY · DOCUMENT EVERYTHING</strong></p>
 
 ---
 
-Copyright © 2026 Oliver-Frank Pristaff. All rights reserved. Dieses Profil erteilt keine Open-Source- oder Wiederverwendungslizenz für JARVIS SYSTEM. Keine ISO-Verteilung.
+Copyright © 2026 Oliver-frank Pristaff. All rights reserved. Dieses Profil erteilt keine Open-Source- oder Wiederverwendungslizenz für JARVIS SYSTEM. Keine ISO-Verteilung.
 
 <!-- Official profile presentation: https://jarvisserver.org -->
