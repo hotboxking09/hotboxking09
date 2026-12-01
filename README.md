@@ -5,7 +5,7 @@
 </p>
 
 <h1 align="center">JARVIS SYSTEM</h1>
-<p align="center"><strong>Independent Technology Project · Operating System · Digital Solutions · Switzerland</strong></p>
+<p align="center"><strong>Independent Technology Project · Operating System · Digital Solutions · Rickenbach, Germany</strong></p>
 <p align="center">
   <a href="https://jarvisserver.org/uebersicht/"><strong>OVERVIEW</strong></a>
   &nbsp;·&nbsp;
